@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>তুমি কি আমার হবে?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Ambient background layers -->
+<div class="bg-shadow" aria-hidden="true"></div>
+<div class="bg-glow bg-glow--one" aria-hidden="true"></div>
+<div class="bg-glow bg-glow--two" aria-hidden="true"></div>
+<div class="bokeh-field" id="bokehField" aria-hidden="true"></div>
+<div class="petal-field" id="petalField" aria-hidden="true"></div>
+<div class="heart-field" id="heartField" aria-hidden="true"></div>
+
+<main id="mainStage">
+
+  <!-- ===================== CINEMATIC SCENE ===================== -->
+  <section class="scene-section" id="sceneSection">
+    <p class="eyebrow" data-reveal>আমার জীবনের সবচেয়ে সুন্দর মুহূর্ত...</p>
+
+    <div class="scene-stage" id="sceneStage">
+      <div class="scene-frame">
+
+        <div class="fairy-lights" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span>
+        </div>
+
+        <img src="couple.jpg" alt="Beautiful Moment" class="scene-img" style="width: 100%; height: auto; border-radius: 16px; object-fit: cover;">
+
+        <div class="scene-sparkles" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="scene-petals" id="scenePetals" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STORY MESSAGE 1 ===================== -->
+  <section class="narrative">
+    <p class="narrative__text" data-reveal>
+      কিছু মানুষ জীবনে হঠাৎ আসে,<br>
+      আর ধীরে ধীরে পুরো পৃথিবীটা বদলে দেয়।<br>
+      তুমি আমার জীবনে ঠিক তেমনই একজন। ❤️
+    </p>
+  </section>
+
+  <!-- ===================== STORY MESSAGE 2 ===================== -->
+  <section class="narrative narrative--alt">
+    <p class="narrative__text" data-reveal>
+      তোমার সাথে কথা বললে আমার দিনটা ভালো হয়ে যায়।<br>
+      তোমার হাসি দেখলে মনটা অকারণে ভালো হয়ে যায়।<br>
+      আর তোমাকে ছাড়া ভবিষ্যৎটা কল্পনা করলে<br>
+      কেন জানি সবকিছু অসম্পূর্ণ মনে হয়।
+    </p>
+  </section>
+
+  <!-- ===================== QUESTION INTRO ===================== -->
+  <section class="question-intro">
+    <p class="question-intro__text" data-reveal>তাই আজ তোমাকে একটা প্রশ্ন করতে চাই... ❤️</p>
+  </section>
+
+  <!-- ===================== MAIN QUESTION + BUTTONS ===================== -->
+  <section class="main-question" id="mainQuestion">
+    <h1 class="headline" data-reveal>
+      তুমি কি আমার হবে? <span class="headline__heart">❤️</span>
+    </h1>
+    <p class="headline__sub" data-reveal>
+      শুধু আজকের জন্য নয়,<br>আমার প্রতিটি আগামী দিনের জন্য।
+    </p>
+
+    <div class="button-row" data-reveal>
+      <button class="btn btn--yes" id="yesBtn" type="button">
+        <span class="btn__icon">❤️</span>
+        <span>হ্যাঁ, আমি তোমার হবো</span>
+      </button>
+      <button class="btn btn--no" id="noBtn" type="button">
+        <span class="btn__icon">🥺</span>
+        <span>একটু ভাবতে দাও</span>
+      </button>
+    </div>
+
+    <p class="no-nudge" id="noNudge" aria-live="polite"></p>
+  </section>
+
+  <!-- ===================== OUR STORY ===================== -->
+  <section class="story" id="story">
+    <h2 class="story__title" data-reveal>আমাদের গল্প</h2>
+    <div class="story__line" data-reveal aria-hidden="true"></div>
+
+    <div class="story__cards">
+      <article class="story-card" data-reveal>
+        <div class="story-card__icon">❤️</div>
+        <h3>একটি দেখা</h3>
+        <p>সেদিন থেকেই গল্পটা একটু অন্যরকম...</p>
+      </article>
+
+      <article class="story-card" data-reveal>
+        <div class="story-card__icon">💕</div>
+        <h3>একটি অনুভূতি</h3>
+        <p>কখন যে তোমাকে এতটা ভালোবেসে ফেলেছি, বুঝতেই পারিনি।</p>
+      </article>
+
+      <article class="story-card" data-reveal>
+        <div class="story-card__icon">💍</div>
+        <h3>একটি স্বপ্ন</h3>
+        <p>আমাদের গল্পটা যেন সারাজীবন এমনই সুন্দর থাকে।</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== FINALE ===================== -->
+  <section class="finale" id="finale">
+    <div class="finale__heart" aria-hidden="true">
+      <span class="finale__heart-glow"></span>
+      ❤️
+    </div>
+    <p class="finale__line" data-reveal>তুমি আমার জীবনের শুধু একটি মানুষ নও,</p>
+    <p class="finale__line finale__line--strong" data-reveal>তুমি আমার সবচেয়ে সুন্দর অনুভূতি। ❤️</p>
+    <p class="finale__english" data-reveal>Will You Be Mine Forever? ❤️</p>
+  </section>
+
+</main>
+
+<!-- ===================== CELEBRATION OVERLAY ===================== -->
+<div class="celebration" id="celebration" aria-hidden="true">
+  <div class="celebration__confetti" id="confettiField"></div>
+  <div class="celebration__hearts" id="celebrationHearts"></div>
+
+  <div class="celebration__content">
+    <div class="big-heart">
+      <span class="big-heart__pulse"></span>
+      ❤️
+    </div>
+    <h2 class="celebration__title">তুমি হ্যাঁ বলেছো! ❤️</h2>
+    <p class="celebration__subtitle">আজ থেকে আমাদের গল্পের নতুন অধ্যায় শুরু হলো।</p>
+    <p class="celebration__subtitle celebration__subtitle--soft">এই গল্পটা যেন সারাজীবন এমনই সুন্দর থাকে। 💕</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
